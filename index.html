@@ -47,6 +47,65 @@
     @media(max-width:600px) { .hero{padding:62px 0;} nav{gap:10px;} nav a{font-size:.84rem;} section{padding:48px 0;} }
   </style>
 </head>
+  <style>
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f9;
+    color: #263238;
+    margin: 0;
+    line-height: 1.7;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 8px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700 !important;
+}
+
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 35px 25px !important;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+section h2 {
+    border-bottom: 2px solid #12345a;
+    padding-bottom: 12px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 12px !important;
+    }
+
+    nav a {
+        margin: 3px !important;
+        font-size: 14px;
+    }
+
+    section {
+        margin: 15px !important;
+        padding: 20px !important;
+    }
+}
+</style>
 <body>
   <nav style="background:#12345a; padding:18px; text-align:center;">
     <a href="#apropos" style="color:white; margin:10px;">À propos</a><a href="#competences" style="color:white; margin:10px;">Compétences</a>
